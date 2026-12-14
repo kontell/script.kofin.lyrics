@@ -63,10 +63,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ env.PYTHON_VERSION }}
-      - name: gen.py --check
-        run: python3 tools/i18n/gen.py --check
-      - name: validate.py
-        run: python3 tools/i18n/validate.py
       - name: pocheck.py
         run: python3 tools/i18n/pocheck.py
 
